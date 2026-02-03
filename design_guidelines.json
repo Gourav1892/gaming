@@ -1,0 +1,142 @@
+{
+  "design_system": {
+    "theme_name": "Cyberpunk Neon",
+    "emotional_tone": "Aggressive, Futuristic, Immersive, High-Tech",
+    "visual_style": "Dark Mode, Neon Accents, Glassmorphism, Glitch Effects, Grid Layouts",
+    "typography": {
+      "headings": {
+        "font_family": "Orbitron, sans-serif",
+        "weights": ["700", "900"],
+        "usage": "Main headings, Hero text, Section titles",
+        "letter_spacing": "tracking-widest"
+      },
+      "subheadings": {
+        "font_family": "Rajdhani, sans-serif",
+        "weights": ["600", "700"],
+        "usage": "Card titles, Navigation, Buttons",
+        "letter_spacing": "tracking-wide"
+      },
+      "body": {
+        "font_family": "Exo 2, sans-serif",
+        "weights": ["400", "500"],
+        "usage": "Paragraphs, Product descriptions, UI text"
+      },
+      "google_fonts_import": "https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;700&family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&display=swap"
+    },
+    "colors": {
+      "palette": {
+        "background": "#050505",
+        "foreground": "#e0e0e0",
+        "primary": "#00f0ff",
+        "primary_foreground": "#000000",
+        "secondary": "#7000df",
+        "secondary_foreground": "#ffffff",
+        "accent": "#ff003c",
+        "accent_foreground": "#ffffff",
+        "muted": "#1a1a1a",
+        "muted_foreground": "#a0a0a0",
+        "card": "#0a0a0a",
+        "card_foreground": "#ffffff",
+        "border": "#333333",
+        "input": "#1f1f1f",
+        "ring": "#00f0ff"
+      },
+      "gradients": {
+        "hero_text": "bg-gradient-to-r from-[#00f0ff] via-[#7000df] to-[#ff003c] bg-clip-text text-transparent",
+        "button_hover": "bg-gradient-to-r from-[#00f0ff] to-[#7000df]",
+        "card_border": "bg-gradient-to-b from-[#ffffff]/20 to-[#ffffff]/5"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-24",
+      "section_gap": "gap-12 md:gap-24",
+      "grid_gap": "gap-6 md:gap-8"
+    },
+    "layout": {
+      "marketing": "Asymmetric 'Tetris' Grid. Use col-span-full for hero, col-span-4 for features.",
+      "shop": "Responsive Grid (grid-cols-1 sm:grid-cols-2 lg:grid-cols-4). Cards with slanted corners.",
+      "dashboard": "High Density Grid. Glassmorphism panels. Sidebar navigation."
+    },
+    "components": {
+      "buttons": {
+        "style": "Sharp edges or slight rounded-sm. Neon glow shadow on hover.",
+        "classes": "rounded-sm font-bold uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,240,255,0.5)] hover:scale-105"
+      },
+      "cards": {
+        "style": "Glassmorphism with neon border on hover.",
+        "classes": "bg-black/40 backdrop-blur-md border border-white/10 hover:border-[#00f0ff]/50 transition-colors duration-300"
+      },
+      "inputs": {
+        "style": "Dark background, bottom border focus.",
+        "classes": "bg-[#121212] border-white/10 focus:border-[#00f0ff] focus:ring-0 rounded-none"
+      }
+    },
+    "effects": {
+      "glassmorphism": "backdrop-blur-xl bg-black/60 border border-white/10",
+      "neon_glow": "shadow-[0_0_10px_#00f0ff]",
+      "glitch_text": "Use CSS animation for glitch effect on main hero text."
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_banner": {
+        "url": "https://images.unsplash.com/photo-1763986365305-109ad3ddbf2b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwZ2FtZSUyMGNvbnNvbGUlMjBjb250cm9sbGVyJTIwbmVvbnxlbnwwfHx8fDE3NzAxMzE0NjV8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Futuristic Game Controller with Neon Lighting",
+        "usage": "Homepage Hero Background"
+      },
+      "gaming_setup": {
+        "url": "https://images.unsplash.com/photo-1629148769165-069e8a9e8a30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBnYW1lciUyMHJvb20lMjBuZW9uJTIwc2V0dXB8ZW58MHx8fHwxNzcwMTMxNDU5fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Cyberpunk Gaming Setup",
+        "usage": "About Us / Features Section"
+      },
+      "community_event": {
+        "url": "https://images.unsplash.com/photo-1576990049702-8418081b420e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwzfHxlc3BvcnRzJTIwZ2FtZXJzJTIwdG91cm5hbWVudCUyMHN0YWdlfGVufDB8fHx8MTc3MDEzMTQ3MHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Esports Tournament Crowd",
+        "usage": "Community / Events Section"
+      },
+      "product_console": {
+        "url": "https://images.unsplash.com/photo-1610561212775-b191f21b6998?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwZ2FtZSUyMGNvbnNvbGUlMjBjb250cm9sbGVyJTIwbmVvbnxlbnwwfHx8fDE3NzAxMzE0NjV8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Gaming Console",
+        "usage": "Product Catalog Placeholder"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, sharp or rounded depending on context."
+    }
+  },
+  "implementation_instructions": {
+    "step_1_setup": [
+      "Install fonts by adding the Google Fonts link to public/index.html",
+      "Update tailwind.config.js to include the new font families (Orbitron, Rajdhani, Exo 2)",
+      "Update src/index.css with the Cyberpunk Neon color palette variables (overriding the default shadcn variables)"
+    ],
+    "step_2_components": [
+      "Customize shadcn components (Button, Card, Input) in src/components/ui to match the 'Cyberpunk' style.",
+      "Remove rounded-md/lg classes and replace with rounded-sm or custom clip-path for a sharper look.",
+      "Add hover effects (glow, border color change) to interactive elements."
+    ],
+    "step_3_layout": [
+      "Build the Homepage with a full-screen Hero section using the 'hero_banner' image and a gradient overlay.",
+      "Create a 'Featured Products' section using a grid layout with glassmorphism cards.",
+      "Ensure the Navbar is sticky with a glassmorphism effect (backdrop-blur-xl)."
+    ],
+    "step_4_dashboard": [
+      "Create a sidebar layout for the Admin Dashboard.",
+      "Use high-contrast charts (recharts) with neon colors (#00f0ff, #7000df) on dark backgrounds."
+    ]
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do NOT use white backgrounds anywhere.",
+      "Do NOT use generic 'Inter' font for headings.",
+      "Do NOT use rounded-xl or rounded-2xl (keep it sharp or slightly rounded).",
+      "Do NOT use default blue/gray shadcn colors."
+    ],
+    "must_do": [
+      "MUST use the defined neon color palette.",
+      "MUST ensure text contrast is accessible (use light gray #e0e0e0 for body text, not dark gray).",
+      "MUST add data-testid to all interactive elements."
+    ]
+  }
+}
